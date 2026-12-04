@@ -1,6 +1,6 @@
 # Hi, I'm Rohan 👋
 
-I’m a software developer and continuous learner focused on Python, data engineering, AI-powered applications, scripting, and automation. My repositories capture hands-on learning projects, practical experiments, and reference material covering everything from Python fundamentals to PySpark and Databricks.
+I’m a Data and AI Engineer and continuous learner focused on Python, data engineering, AI-powered applications, scripting, and automation. My repositories capture hands-on learning projects, practical experiments, and reference material covering everything from Python fundamentals to PySpark and Databricks.
 
 ## 🚀 Featured Work
 
